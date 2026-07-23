@@ -94,10 +94,11 @@ Across the **64 in-bucket volumes**, the auditor found **no** other disagreement
   directions; declared `scale` factors are consistent with the shape progression;
   every pyramid follows exact ceil-halving; dtype / ndim / `dimension_separator`
   are uniform within each volume.
-- **Pyramid value-correctness** (`--deep`) — for every volume, **every** level
-  transition matches the canonical operator
-  `level[n+1] = round(mean(level[n] over 2×2×2)) → cast to dtype`, verified on
-  signal-rich aligned blocks. *(Full tallies in the [`--deep` report](reports/report.md).)*
+- **Pyramid value-correctness** (`--deep`) — across all 64 in-bucket volumes,
+  **all 320 sampled level-transitions** (5 per volume) match the canonical
+  operator `level[n+1] = round(mean(level[n] over 2×2×2)) → cast to dtype`
+  **exactly — 320/320, zero deviations**, verified on signal-rich aligned blocks.
+  *(Full per-volume tallies in the [`--deep` report](reports/report.md).)*
 
 The 7 catalogued-but-not-in-open-bucket volumes (3 × `PHerc0332`, 2 × `PHerc1667`,
 2 × `PHercParis4`, all 2023 DLS scans) are listed in the report for completeness.

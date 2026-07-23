@@ -2,7 +2,7 @@
  "bucket": "vesuvius-challenge-open-data",
  "n_samples": 39,
  "n_volumes": 71,
- "deep": false,
+ "deep": true,
  "volumes": [
   {
    "sample": "PHerc0332",
@@ -17,7 +17,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 98.5,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0332",
@@ -59,7 +116,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0846A",
@@ -74,7 +188,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 97.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0175A",
@@ -89,7 +260,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0500P2",
@@ -104,7 +332,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 95.7,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 80.7,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 59.9,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0500P2",
@@ -119,7 +404,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 0.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 0.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 13.3,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 29.7,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 36.1,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0500P2",
@@ -134,7 +476,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 90.9,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 65.5,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 32.8,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0500P2",
@@ -149,7 +548,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0343",
@@ -164,7 +620,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHercMANBp",
@@ -179,7 +692,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 99.1,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 99.8,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 90.6,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 73.4,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHercMANBp",
@@ -194,7 +764,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 95.9,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 81.7,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 70.2,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 64.5,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 54.6,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0814",
@@ -209,7 +836,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 99.9,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0814",
@@ -224,7 +908,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 98.2,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0814",
@@ -239,7 +980,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 99.9,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0826",
@@ -254,7 +1052,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 96.6,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0483B",
@@ -269,7 +1124,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0211",
@@ -284,7 +1196,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 99.9,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0490A",
@@ -299,7 +1268,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0306B",
@@ -314,7 +1340,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0813",
@@ -329,7 +1412,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc1218",
@@ -344,7 +1484,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 99.9,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 85.9,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0125",
@@ -359,7 +1556,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 89.6,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0175B",
@@ -374,7 +1628,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHercMAN5",
@@ -389,7 +1700,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHercParis3",
@@ -404,7 +1772,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0343P",
@@ -419,7 +1844,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 99.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0343P",
@@ -434,7 +1916,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 79.3,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 47.7,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 27.1,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0846B",
@@ -449,7 +1988,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 95.9,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc1451",
@@ -464,7 +2060,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 83.9,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc1451",
@@ -479,7 +2132,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0358",
@@ -494,7 +2204,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 99.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHercMANB",
@@ -509,7 +2276,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 99.9,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0841",
@@ -524,7 +2348,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0841",
@@ -539,7 +2420,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0191",
@@ -554,7 +2492,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc1299",
@@ -569,7 +2564,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 98.5,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0800",
@@ -584,7 +2636,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0139",
@@ -599,7 +2708,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0139",
@@ -614,7 +2780,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0139",
@@ -629,7 +2852,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0139",
@@ -644,7 +2924,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 99.2,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 99.7,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0139",
@@ -659,7 +2996,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 94.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0139",
@@ -674,7 +3068,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0139",
@@ -689,7 +3140,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 99.1,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 99.7,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0490B",
@@ -704,7 +3212,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0483A",
@@ -719,7 +3284,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 87.3,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc1667",
@@ -743,7 +3365,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 99.2,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc1667",
@@ -767,7 +3446,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0257",
@@ -782,7 +3518,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 92.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHercParis4",
@@ -797,7 +3590,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 99.8,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 98.5,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHercParis4",
@@ -821,7 +3671,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 99.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 99.9,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 88.8,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 55.4,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 21.6,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHercParis4",
@@ -836,7 +3743,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 98.7,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 89.4,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 55.8,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 21.9,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHercParis4",
@@ -860,7 +3824,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHercParis4",
@@ -875,7 +3896,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0268",
@@ -890,7 +3968,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc1545",
@@ -905,7 +4040,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 91.3,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc1447",
@@ -920,7 +4112,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 99.8,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc1203",
@@ -935,7 +4184,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc1203",
@@ -950,7 +4256,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0172",
@@ -965,7 +4328,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 1
+   "n_findings": 1,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0172",
@@ -980,7 +4400,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0009B",
@@ -995,7 +4472,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 0.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 0.2,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 24.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 36.9,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 44.6,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0009B",
@@ -1010,7 +4544,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 99.8,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 100.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 99.8,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 70.9,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 36.4,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   },
   {
    "sample": "PHerc0009B",
@@ -1025,7 +4616,64 @@
    ],
    "dtype": "|u1",
    "status": "audited",
-   "n_findings": 0
+   "n_findings": 0,
+   "value_pairs": [
+    {
+     "from": "0",
+     "to": "1",
+     "best": "mean_round",
+     "signal_pct": 0.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "1",
+     "to": "2",
+     "best": "mean_round",
+     "signal_pct": 0.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "2",
+     "to": "3",
+     "best": "mean_round",
+     "signal_pct": 0.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "3",
+     "to": "4",
+     "best": "mean_round",
+     "signal_pct": 1.9,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    },
+    {
+     "from": "4",
+     "to": "5",
+     "best": "mean_round",
+     "signal_pct": 22.0,
+     "mean_round": [
+      0.0,
+      0.0,
+      100.0
+     ]
+    }
+   ]
   }
  ],
  "findings": [
@@ -1054,7 +4702,7 @@
    }
   }
  ],
- "elapsed_s": 218.6,
+ "elapsed_s": 4703.2,
  "n_findings": 1,
  "n_high": 1
 }

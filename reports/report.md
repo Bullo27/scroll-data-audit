@@ -2,9 +2,9 @@
 
 - bucket: `vesuvius-challenge-open-data`
 - samples: **39**, volumes audited: **71**
-- deep value-check: **no**
+- deep value-check: **yes**
 - findings: **1** (1 HIGH)
-- elapsed: 218.6 s
+- elapsed: 4703.2 s
 
 64 volumes present in the open bucket; 7 catalog volumes not found there.
 
