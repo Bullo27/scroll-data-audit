@@ -105,11 +105,33 @@ The 7 catalogued-but-not-in-open-bucket volumes (3 × `PHerc0332`, 2 × `PHerc16
 
 ---
 
+## 🟡 MED — four volumes publish `properties.shape: null` (2026-08-18; villa#1503)
+
+Reported by [@nerln in villa#1503](https://github.com/ScrollPrize/villa/issues/1503)
+and independently confirmed by this tool's 2026-08-18 run: four in-bucket volumes
+carry `properties.shape: null` in the root catalog while their level-0 arrays exist
+with normal six-level pyramids:
+
+| volume | catalog | actual L0 `.zarray` |
+|---|---|---|
+| `PHerc0343P/20250521134555` | `null` | `[5398, 5057, 5057]` |
+| `PHerc0500P2/20250528085330` | `null` | `[15838, 9423, 9423]` |
+| `PHerc0500P2/20250526151718` | `null` | `[28096, 18209, 18209]` |
+| `PHerc0500P2/20250820143440` | `null` | `[7057, 4196, 4196]` |
+
+**Honest note on coverage:** this tool's earlier runs reported these volumes clean.
+The `catalog_shape` check's guard (`if not catalog_shape: return []`) treated a null
+shape as "nothing to compare" and silently skipped it — a blind spot, fixed the same
+day: a null/absent catalog shape with an existing level-0 array is now its own MED
+finding, `catalog_shape_missing` (regression-tested against exactly this case).
+
+---
+
 ## Methodology & disclosure
 
 - Anonymous, read-only public-data access; metadata-only for the cross-source
   checks, small aligned block reads for value-correctness. Deterministic; all
-  check logic is unit-tested offline (`tests/test_checks.py`, 11/11).
+  check logic is unit-tested offline (`tests/test_checks.py`, 12/12).
 - Every read is retried — an early version without retries produced three
   *false* "missing level" hits from transient S3 errors, all of which vanished
   on direct re-verification. The single finding above was confirmed by hand

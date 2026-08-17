@@ -33,6 +33,18 @@ def test_shape_match_and_mismatch():
     assert f[0].evidence["delta"] == [-204, 0, 0]
 
 
+def test_shape_null_is_flagged_not_skipped():
+    # villa#1503: four volumes shipped properties.shape null while their
+    # level-0 arrays exist; the old guard silently passed them.
+    f = checks.check_catalog_shape("S", "v", None, [5398, 5057, 5057])
+    assert len(f) == 1 and f[0].check == "catalog_shape_missing"
+    assert f[0].severity == "MED"
+    assert f[0].evidence == {"catalog_shape": None,
+                             "array_shape": [5398, 5057, 5057]}
+    # No array on our side -> still nothing to compare against.
+    assert checks.check_catalog_shape("S", "v", None, None) == []
+
+
 def test_dtype():
     assert checks.check_dtype("S", "v", "uint8", "|u1") == []
     assert checks.check_dtype("S", "v", "uint16", "<u2") == []

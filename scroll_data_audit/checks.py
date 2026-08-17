@@ -98,9 +98,24 @@ def check_catalog_shape(
     sample: str, volume: str, catalog_shape: Optional[Sequence[int]],
     l0_shape: Optional[Sequence[int]],
 ) -> List[Finding]:
-    """Catalog ``properties.shape`` must equal the actual level-0 array shape."""
-    if not catalog_shape or not l0_shape:
+    """Catalog ``properties.shape`` must equal the actual level-0 array shape.
+
+    A null/absent catalog shape while the level-0 array exists is itself a
+    defect, not a skip: the extent is plainly knowable (the array is right
+    there), and consumers resolving extents from the catalog get ``None``.
+    Four such volumes shipped by 2026-08 (villa#1503) and this check's old
+    ``if not catalog_shape`` guard silently passed all four. Reported as MED
+    (an absence), distinct from the HIGH contradiction case below.
+    """
+    if not l0_shape:
         return []
+    if not catalog_shape:
+        return [Finding(
+            "MED", "catalog_shape_missing", sample, volume,
+            f"catalog properties.shape is null/absent but the level-0 array "
+            f"exists with shape {list(l0_shape)}",
+            {"catalog_shape": None, "array_shape": list(l0_shape)},
+        )]
     if list(catalog_shape) != list(l0_shape):
         return [Finding(
             "HIGH", "catalog_shape_vs_array", sample, volume,
