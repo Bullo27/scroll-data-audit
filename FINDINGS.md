@@ -105,10 +105,13 @@ The 7 catalogued-but-not-in-open-bucket volumes (3 × `PHerc0332`, 2 × `PHerc16
 
 ---
 
-## 🟡 MED — four volumes publish `properties.shape: null` (2026-08-18; villa#1503)
+## 🟡 MED — four volumes publish `properties.shape: null` (2026-08-18; villa#1516)
 
-Reported by [@nerln in villa#1503](https://github.com/ScrollPrize/villa/issues/1503)
-and independently confirmed by this tool's 2026-08-18 run: four in-bucket volumes
+Reported by @nerln in
+[villa#1503](https://github.com/ScrollPrize/villa/issues/1503), re-filed by them as
+[villa#1516](https://github.com/ScrollPrize/villa/issues/1516) (canonical; same
+finding, with a supporting argument they retracted removed from the body) and
+independently confirmed by this tool's 2026-08-18 runs: four in-bucket volumes
 carry `properties.shape: null` in the root catalog while their level-0 arrays exist
 with normal six-level pyramids:
 
