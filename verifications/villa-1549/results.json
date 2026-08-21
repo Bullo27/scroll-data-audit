@@ -1,0 +1,29 @@
+{
+ "678": {
+  "walk_len": 1756,
+  "onrow_frac": 0.979498861047836,
+  "longest_bare_vx": 20,
+  "band_center_start": 3.5,
+  "band_center_min": -29.5,
+  "band_center_end": 2.5,
+  "band_center_p05": -13.5
+ },
+ "680": {
+  "walk_len": 1660,
+  "onrow_frac": 0.9475903614457831,
+  "longest_bare_vx": 31,
+  "band_center_start": -1.0,
+  "band_center_min": -29.5,
+  "band_center_end": -16.5,
+  "band_center_p05": -20.5
+ },
+ "682": {
+  "walk_len": 1644,
+  "onrow_frac": 0.8838199513381995,
+  "longest_bare_vx": 54,
+  "band_center_start": -1.75,
+  "band_center_min": -29.5,
+  "band_center_end": 1.0,
+  "band_center_p05": -2.0
+ }
+}

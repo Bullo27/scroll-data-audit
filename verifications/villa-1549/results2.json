@@ -1,0 +1,26 @@
+{
+ "678": {
+  "start": 0.0,
+  "end": 1.0,
+  "tracked_frac": 0.9971526195899773,
+  "departed_cols": 9,
+  "first_departed_s": 838,
+  "takeover_cols": 0
+ },
+ "680": {
+  "start": 0.5,
+  "end": 0.5,
+  "tracked_frac": 0.9897590361445783,
+  "departed_cols": 0,
+  "first_departed_s": null,
+  "takeover_cols": 0
+ },
+ "682": {
+  "start": 0.0,
+  "end": 1.0,
+  "tracked_frac": 0.920316301703163,
+  "departed_cols": 0,
+  "first_departed_s": null,
+  "takeover_cols": 0
+ }
+}
